@@ -1,0 +1,28 @@
+# Project TODO
+
+- [x] Database schema for faculties, batches, rooms, labs, settings, timetables
+- [x] Upload college image to S3 storage
+- [x] Install additional dependencies (jspdf, xlsx, html2canvas, gsap)
+- [x] Configure dark theme with cinematic design tokens
+- [x] Build cinematic homepage with college image hero section
+- [x] Build Faculty Management page (CRUD)
+- [x] Build Student Batch Management page (CRUD)
+- [x] Build Classroom/Lab Management page (CRUD)
+- [x] Build Timetable Settings page
+- [x] Build Timetable Generator with constraint satisfaction algorithm
+- [x] Build interactive timetable view with conflict detection and highlighting
+- [x] Build Analytics Dashboard with Recharts
+- [x] Build Reports page with export (PDF, XLSX, CSV)
+- [x] Build Global Search functionality
+- [x] Build Export functionality (PDF, XLSX, CSV)
+- [x] Build Dashboard with live counters
+- [x] Build About page
+- [x] Add glassmorphism UI, animations, and responsive design
+- [x] Test and fix all features
+- [x] Implement proper conflict highlighting with color-coded indicators and resolution suggestions
+- [x] Implement real free-slot analytics with computed occupancy metrics
+- [x] Verify real-time conflict re-validation in timetable editor
+- [x] Derive analytics free-slot/utilization metrics from actual settings
+- [x] Return structured conflict objects from backend for precise cell highlighting
+- [x] Add server-side re-validation on timetable updates
+- [x] Final checkpoint and deliver
